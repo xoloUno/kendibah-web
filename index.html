@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kendibah — A clean remote app for your smart TV</title>
-  <meta name="description" content="Kendibah is a remote for your Roku or Samsung TV, made to feel at home on iPhone and iPhone Duo. A trackpad, your keyboard and Control Center. Try it free for 7 days, then buy it once. No subscription." />
+  <meta name="description" content="Kendibah is a remote for your Roku or Samsung TV, made to feel at home on iPhone, iPhone Duo and Apple Watch. A trackpad or arrows, your keyboard, widgets and Control Center. Try it free for 7 days, then buy it once. No subscription." />
   <!-- No apple-itunes-app or theme-color tags: with them, swiping back to this page in Safari
        on iPhone left it at the top instead of where the visitor was (owner's test, 2026-11-16). -->
   <link rel="icon" type="image/png" href="images/favicon-64.png" />
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://kendibah.com/" />
   <meta property="og:title" content="Kendibah — A clean remote app for your smart TV" />
-  <meta property="og:description" content="A remote for your Roku or Samsung TV, made to feel at home on iPhone and iPhone Duo. Try it free for 7 days, then buy it once." />
+  <meta property="og:description" content="A remote for your Roku or Samsung TV, made to feel at home on iPhone, iPhone Duo and Apple Watch. Try it free for 7 days, then buy it once." />
   <meta property="og:image" content="https://kendibah.com/images/og.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <style>
@@ -191,6 +191,7 @@
 
     .hero-art .back { right: 0; top: 0; width: 54%; opacity: 0.96; }
     .hero-art .front { left: 0; top: 9%; }
+    .hero-art .watch { right: -4%; top: 47%; width: 38%; filter: drop-shadow(0 20px 32px rgba(0, 0, 0, 0.5)); }
 
     /* Feature rows */
 
@@ -232,6 +233,30 @@
       justify-self: center;
       width: min(100%, 300px);
       filter: drop-shadow(0 22px 36px rgba(3, 27, 61, 0.22));
+    }
+
+    /* Apple Watch */
+
+    .watch { padding: 40px 0 96px; }
+
+    .watch-shots {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    .watch-shots figure { width: min(42%, 260px); }
+
+    .watch-shots img {
+      margin: 0 auto;
+      filter: drop-shadow(0 22px 36px rgba(3, 27, 61, 0.22));
+    }
+
+    .watch-shots figcaption {
+      text-align: center;
+      font-size: 15px;
+      color: var(--muted);
+      margin-top: 16px;
     }
 
     /* iPhone Duo band */
@@ -455,6 +480,8 @@
 
       .duo-shots { grid-template-columns: minmax(0, 1fr); gap: 40px; }
 
+      .watch-shots { gap: 20px; }
+
       .cards { grid-template-columns: 1fr 1fr; }
 
       .promises { grid-template-columns: 1fr; }
@@ -475,7 +502,7 @@
 
       .features, .more, .duo, .support { padding-top: 72px; }
 
-      .duo { padding-bottom: 72px; }
+      .duo, .watch { padding-bottom: 72px; }
 
       .section-intro { margin-bottom: 56px; }
 
@@ -508,7 +535,7 @@
       <div class="hero-copy">
         <p class="eyebrow">For Roku and Samsung TVs</p>
         <h1>A clean remote app for your smart TV.</h1>
-        <p class="lede">Kendibah is a remote for the TV you already own, made to feel at home on iPhone. It opens straight to the TV you used last and works over your Wi-Fi, with no account.</p>
+        <p class="lede">Kendibah is a remote for the TV you already own, made to feel at home on iPhone and Apple Watch. It opens straight to the TV you used last and works over your Wi-Fi, with no account.</p>
         <div class="cta">
           <a class="badge" href="https://apps.apple.com/app/id6827920208">
             <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="162" height="54" />
@@ -520,6 +547,7 @@
       <div class="hero-art">
         <img class="back" src="images/apps-inputs.webp" alt="" width="720" height="1492" />
         <img class="front" src="images/remote.webp" alt="Kendibah's remote on iPhone: a trackpad with volume, Back, Home and Play/Pause" width="720" height="1492" />
+        <img class="watch" src="images/watch-remote.webp" alt="Kendibah's remote on Apple Watch" width="563" height="928" />
       </div>
     </div>
   </header>
@@ -531,7 +559,7 @@
         <div class="section-intro">
           <p class="eyebrow">The remote</p>
           <h2>Everything your remote does, on the phone in your hand.</h2>
-          <p>Swipe on a trackpad to move around and tap to select, with Back, Home, Play/Pause, Mute and Power always in reach.</p>
+          <p>Swipe on a trackpad to move around and tap to select, or switch any TV to Directional Buttons if you prefer arrows. Back, Home, Play/Pause, Mute and Power are always in reach.</p>
         </div>
 
         <div class="row">
@@ -545,17 +573,45 @@
         <div class="row flip">
           <div>
             <h3>A whole remote on your Home Screen.</h3>
-            <p>Add the Kendibah widget and control your TV without opening the app.</p>
+            <p>Add the Kendibah widget, up to the Extra Large size, and control your TV without opening the app. It's laid out like the remote, with Glass or Flat buttons in Dark or Light.</p>
           </div>
           <img class="row-art" src="images/widget.webp" alt="The Kendibah widget on the iPhone Home Screen, with a direction pad and remote buttons" width="720" height="1492" loading="lazy" />
         </div>
 
         <div class="row">
           <div>
+            <h3>Your remote stays on the Lock Screen.</h3>
+            <p>After you use the remote, its buttons wait on the Lock Screen in a Live Activity: volume, Mute, Play/Pause, Back, Home and Power. You choose how long it stays, from 10 minutes up to 8 hours.</p>
+          </div>
+          <img class="row-art" src="images/live-activity.webp" alt="Kendibah's Live Activity on the iPhone Lock Screen, with volume, Play/Pause, Back and Home buttons" width="720" height="1492" loading="lazy" />
+        </div>
+
+        <div class="row flip">
+          <div>
             <h3>Build a remote in Control Center.</h3>
-            <p>Add buttons to open the remote, play or pause, mute and power. After you use the remote, its buttons stay on the Lock Screen for a few minutes.</p>
+            <p>Add a button that opens the remote to the TV you choose, plus buttons for each control: volume, Mute, Power, the arrows and OK, Play/Pause, Back and Home.</p>
           </div>
           <img class="row-art" src="images/control-center.webp" alt="Kendibah's buttons arranged as a remote in Control Center" width="720" height="1492" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section class="watch" id="apple-watch">
+      <div class="wrap">
+        <div class="section-intro">
+          <p class="eyebrow">New in 1.1</p>
+          <h2>Now on Apple Watch.</h2>
+          <p>A trackpad with Back, Home, Play/Pause, Mute and Power, and the Digital Crown for volume. Switch between your TVs right from your wrist. After you use the remote, Play/Pause waits in the Smart Stack; tap it to open the remote.</p>
+        </div>
+        <div class="watch-shots">
+          <figure>
+            <img src="images/watch-remote.webp" alt="Kendibah on Apple Watch Ultra: a trackpad for the Bedroom TV, with Mute, Play/Pause, Back and Home" width="563" height="928" loading="lazy" />
+            <figcaption>Swipe to move, tap to select</figcaption>
+          </figure>
+          <figure>
+            <img src="images/watch-tvs.webp" alt="Kendibah on Apple Watch Ultra: a Power button above a list of TVs" width="563" height="928" loading="lazy" />
+            <figcaption>Power and your TVs, one tap away</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -643,7 +699,7 @@
         <a class="badge" href="https://apps.apple.com/app/id6827920208">
           <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="162" height="54" loading="lazy" />
         </a>
-        <p class="requires">Requires iOS 27 or later.</p>
+        <p class="requires">Requires iOS 27 or later. The Apple Watch app requires watchOS 27 or later.</p>
       </div>
     </section>
 
@@ -664,8 +720,9 @@
 
   <footer>
     <p>Kendibah is not affiliated with Roku, Samsung, Google, Amazon, LG or VIZIO. Roku is a trademark of Roku, Inc. Samsung and The Frame are trademarks of Samsung Electronics Co., Ltd. Google TV and Android TV are trademarks of Google LLC. Amazon and Fire TV are trademarks of Amazon.com, Inc. or its affiliates. LG and webOS are trademarks of LG Electronics Inc. VIZIO and SmartCast are trademarks of VIZIO, Inc.</p>
-    <p>Apple, the Apple logo, iPhone and Siri are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+    <p>Apple, the Apple logo, Apple Watch, Digital Crown, iPhone and Siri are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
     <p>&copy; 2026 Erik Jimenez</p>
+    <p>Curious? Tap the icon in About.</p>
   </footer>
 
 </body>
