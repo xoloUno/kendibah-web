@@ -35,6 +35,7 @@
     }
 
     .app-name {
+      display: inline-block;
       font-size: 13px;
       font-weight: 600;
       letter-spacing: 0.12em;
@@ -372,9 +373,9 @@
 <body>
 
   <header>
-    <div class="app-name">Kendibah</div>
+    <a class="app-name" href="https://kendibah.com/">Kendibah</a>
     <h1>Frequently Asked Questions</h1>
-    <p class="meta">For Roku and Samsung TVs &nbsp;·&nbsp; Last updated: November 16, 2026</p>
+    <p class="meta">For Roku and Samsung TVs &nbsp;·&nbsp; Last updated: December 14, 2026</p>
   </header>
 
   <main>
@@ -471,13 +472,48 @@
       <ul>
         <li>On a Roku streaming player, as opposed to a Roku TV, Kendibah doesn't offer channels or inputs, and volume and power work only when the player can control the TV.</li>
         <li>On Samsung TVs, what you type or dictate goes to Samsung's own on-screen keyboard. Apps that draw their own keyboard, such as YouTube and the Apple TV app, don't receive it.</li>
-        <li>Now Playing needs the TV to report what's playing. Only Roku does, so Now Playing works with Roku only. The remote's Live Activity on the Lock Screen, with Back, Home, Play/Pause, Mute and Power, works with every TV.</li>
+        <li>Now Playing needs the TV to report what's playing. Only Roku does, so Now Playing works with Roku only. The remote's Live Activity on the Lock Screen, with volume, Mute, Play/Pause, Back, Home and Power, works with every TV.</li>
         <li>With a Roku, your iPhone's volume buttons control the TV while Kendibah is open on screen.</li>
       </ul>
     </section>
 
     <section>
-      <h2 id="settings">2. TV Settings You May Need to Turn On</h2>
+      <h2 id="watch-and-iphone">2. Apple Watch, Widgets and the Lock Screen</h2>
+
+      <div class="setting" id="apple-watch">
+        <h4>Apple Watch</h4>
+        <p class="path"><strong>Requires watchOS 27 or later</strong></p>
+        <p>Kendibah on Apple Watch has a trackpad with Back, Home, Play/Pause, Mute and Power. Turn the Digital Crown to change the volume, and tap &ldquo;&hellip;&rdquo; for Power and to switch between your TVs. It works with every TV you've added on your iPhone.</p>
+        <p>The watch sends its commands through your iPhone, so keep your iPhone nearby. If the watch asks you to open Kendibah on your iPhone, do that and try again. Start the free trial or unlock Kendibah on your iPhone; the watch follows it.</p>
+        <p>If Kendibah isn't on your watch, open the Watch app on your iPhone and install it from Available Apps.</p>
+      </div>
+
+      <div class="setting" id="smart-stack">
+        <h4>Smart Stack</h4>
+        <p>After you use the remote, its Live Activity also shows in your watch's Smart Stack. Play/Pause works right from there, and tapping it opens the watch remote.</p>
+      </div>
+
+      <div class="setting" id="directional-buttons">
+        <h4>Directional Buttons</h4>
+        <p class="path">Tap the TV's name at the top of the remote, then <strong>TVs &amp; Settings &gt; Navigation</strong></p>
+        <p>Prefer arrows to swiping? Choose Directional Buttons, and a ring of arrows takes the trackpad's place. Each TV keeps its own choice.</p>
+      </div>
+
+      <div class="setting" id="live-activity">
+        <h4>Live Activity on the Lock Screen</h4>
+        <p class="path">Tap the TV's name at the top of the remote, then <strong>TVs &amp; Settings &gt; Live Activity</strong></p>
+        <p>Choose how long the remote's buttons stay on the Lock Screen after you use it, from 10 minutes up to 8 hours, or turn it off.</p>
+      </div>
+
+      <div class="setting" id="widgets">
+        <h4>Home Screen widgets</h4>
+        <p class="path">Touch and hold the Home Screen, tap <strong>Edit &gt; Add Widget</strong>, then find Kendibah</p>
+        <p>The Remote widget comes in four sizes, up to Extra Large for a whole remote. Touch and hold it and choose Edit Widget to pick the TV, Glass or Flat buttons, and Dark or Light.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 id="settings">3. TV Settings You May Need to Turn On</h2>
       <p>Some features need a setting turned on in the TV. Menu names and paths may differ by model and software version. If yours look different, look for a setting with the same or a similar name.</p>
 
       <h3 id="roku">Roku</h3>
@@ -517,7 +553,7 @@
     </section>
 
     <section>
-      <h2 id="other-brands">3. Other TV Brands</h2>
+      <h2 id="other-brands">4. Other TV Brands</h2>
       <p>Kendibah also connects to LG, Google TV, Fire TV and Vizio TVs. Support for them was built and tested on emulators but hasn't been tried on real TVs yet, so some features may not work as described here. If yours gives you trouble, please <a href="https://testflight.apple.com/join/XKceNbn1">join the TestFlight beta</a> and leave feedback.</p>
       <p>Recent Sony BRAVIA TVs run Google TV and are expected to work like the Google TV column.</p>
 
@@ -648,7 +684,7 @@
     </section>
 
     <section>
-      <h2 id="contact">4. Still Need Help?</h2>
+      <h2 id="contact">5. Still Need Help?</h2>
       <p>If your question isn't answered here, or your TV's menus don't match this page, let us know.</p>
       <form class="contact-block support-form" id="support-form" hidden>
         <label for="tv-brand">TV brand</label>

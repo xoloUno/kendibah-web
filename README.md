@@ -20,7 +20,8 @@ and the terms of service. Static HTML with no build step.
 - `faq.html`: what Kendibah can do on Roku and Samsung TVs, and the TV settings it needs
 - `privacy.html`, `terms.html`: the legal pages
 - `images/`: web copies of the approved App Store screenshots (the framed captures, trimmed and
-  saved as WebP), the app icon rendered from `KendibahApp/AppIcon.icon` with Icon Composer's
+  saved as WebP; the iPhone shots from the large-display set, 720 wide; the Apple Watch shots framed
+  with frames-cli as `Watch Ultra 2024` in `Natural + Titanium Milanese Loop`, like the App Store's), the app icon rendered from `KendibahApp/AppIcon.icon` with Icon Composer's
   `ictool`, and `og.png` for link previews
 
 The App Store badge loads from Apple's marketing tools
