@@ -10,19 +10,20 @@ privacy policy, the terms, and the universal-links file. The app repo keeps only
 
 | File | Rule |
 |---|---|
-| `public/index.html` | App Store support and marketing URL. It must always show a contact address. |
+| `public/index.html` | App Store support and marketing URL. It must always link to a contact address. |
 | `public/privacy.html`, `public/terms.html` | The app and App Store metadata link here. Never rename or move them. Update "Last updated" with every change of substance. |
 | `public/faq.html` | What Kendibah can do on Roku and Samsung TVs, and the TV settings it needs. |
 | `public/404.html` | Shown for any unknown address. Its links start with `/`, because it appears at any depth. |
 | `public/images/` | Screenshots, the app icon and `og.png`; see below. |
 | `public/.well-known/apple-app-site-association` | Universal links. JSON, no file extension, served without a redirect. |
-| `public/_headers` | Serves the universal-links file as JSON. |
+| `public/_headers` | Serves the universal-links file as JSON, and sets two security headers on every page. |
 | `wrangler.jsonc` | Cloudflare settings. Only `public/` is published. |
 
 ## Publishing
 
 - **Merging to `main` publishes the site, so every merge needs the owner's OK.** Work on a branch
   and open a PR; Cloudflare adds a preview link to it.
+- The Worker `kendibah-web` serves kendibah.com and www.kendibah.com. Both are set in Cloudflare, not here.
 - This repo is public. Keep secrets, private plans and unreleased details out of files, commits
   and PRs.
 - Check a change locally with `npx wrangler dev`.
